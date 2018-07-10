@@ -4,4 +4,4 @@
 - 観光: / [諏訪](suwa) / [シンガポール](singapore) / [三浦半島](miura)
 - お金: / [投資判断](invest) / 
 - 趣味: / [アニメ等](anime) / 
-- 教養: / [素数](integer) / 
+- 教養: / [素数](integer) / [行動経済](decision)
