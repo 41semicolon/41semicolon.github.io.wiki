@@ -5,3 +5,4 @@
 - お金: / [投資判断](invest) / 
 - 趣味: / [アニメ等](anime) / [iOSゲーム](iosgame)
 - 教養: / [素数](integer) / [行動経済](decision) /[名言？](meigen)
+  - 論理: [ラッセルのパラドックス](paradoxR)
