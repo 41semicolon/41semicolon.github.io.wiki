@@ -6,5 +6,5 @@
 - 趣味: / [アニメ等](anime) / [iOSゲーム](iosgame)
 - 教養: / [行動経済](decision) /[名言？](meigen)
   - 数学: / [素数](integer)
-  - 論理: / [FAQ](logicFAQ) / [ラッセルのパラドックス](paradoxR)
+  - 論理: / [略歴](logicHistory) / [FAQ](logicFAQ) / [ラッセルのパラドックス](paradoxR)
   - 思想: / [論考](LW1) / 
