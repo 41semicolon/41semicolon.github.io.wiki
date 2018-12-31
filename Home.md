@@ -7,4 +7,6 @@
 - 教養: / [行動経済](decision) /[名言？](meigen)
   - 数学: / [素数](integer) / [情報](infoTech)
   - 論理: / [略歴](logicHistory) / [FAQ](logicFAQ) / [ラッセルのパラドックス](paradoxR)
-  - 思想: / [断片](snote1) / [論考](LW1) / 
+  - 思想: / [断片](snote1) / [論考](LW1) /
+- PC:
+  - 環境設定: / [機械学習](setupML) / 
