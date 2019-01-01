@@ -9,10 +9,8 @@
 
 
 
-## Conda/Notebook設定
-生のPythonを入れるよりも、全部入りの環境であるAnacondaを入れた方が楽なので、AnacondaのWebサイトから Python3.7対応のインストーラーをダウンロードしてポチポチやる。起動しやすいようにAnacondaプロンプトをタスクバーにピン止め。`python -V`でバージョンを確認。Ctrl+Z でREPLが終わることを確認。
+## 環境設定
+**conda導入**:生のPythonを入れるよりも、全部入りの環境であるAnacondaを入れた方が楽なので、AnacondaのWebサイトから Python3.7対応のインストーラーをダウンロードしてポチポチやる。起動しやすいようにAnacondaプロンプトをタスクバーにピン止め。`python -V`でバージョンを確認。Ctrl+Z でREPLが終わることを確認。
 
-`pip install notebook` でインストールして `jupyter notebook`で起動&Webブラウザが勝手に立ち上がることを確認。Python 3のノートが作れる＆pythonの実行ができることを確認。
-
-
+**環境**: `conda --create envML` で環境を作り `conda activate envML` で環境に入る。`pip install tensorflow-gpu notebook matplotlib` とやって必要なものをインストール。`jupyter notebook`で起動&Webブラウザが勝手に立ち上がることを確認。Python 3のノートが作れる＆pythonの実行ができることを確認。（注: 環境作成は必須。作らないと tensorflow-gpu がコンフリクトして入らない）
 
