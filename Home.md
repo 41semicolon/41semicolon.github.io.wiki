@@ -5,7 +5,7 @@
 - お金: / [投資判断](invest) / 
 - 趣味: / [アニメ等](anime) / [iOSゲーム](iosgame)
 - 教養: / [行動経済](decision) /[名言？](meigen)
-  - 数学: / [素数](integer) / [情報](infoTech)
+  - 数学: / [素数](integer) / [情報理論](infoTech) / [ルベーグ積分](integralL)
   - 論理: / [略歴](logicHistory) / [FAQ](logicFAQ) / [ラッセルのパラドックス](paradoxR)
   - 思想: / [断片](snote1) / [論考](LW1) /
 - PC:
