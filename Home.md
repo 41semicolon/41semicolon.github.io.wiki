@@ -5,8 +5,8 @@
 - お金: / [投資判断](invest) / [税](tax)
 - 趣味: / [アニメ等](anime) / [iOSゲーム](iosgame) / [ロープ](rope)
 - 教養: / [行動経済](decision) /[名言？](meigen)
-  - 数学: / [素数](integer) / [群環体](grf) /[情報理論](infoTech) / [ルベーグ積分](integralL)
+  - 数学: / [素数](integer) / [群環体](grf) / [情報理論](infoTech) / [ルベーグ積分](integralL)
   - 論理: / [略歴](logicHistory) / [FAQ](logicFAQ) / [直観論理](logicI) / [ラッセルの逆理](paradoxR)
-  - 思想: / [断片](snote1) / [論考](LW1) /
+  - 思想: / [断片](snote1) / [論考](LW1) / [分析哲学](asoph)
 - PC:
   - 環境設定: / [機械学習](setupML) / 
