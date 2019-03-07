@@ -9,6 +9,6 @@
   - 論理: / [略歴](logicHistory) / [FAQ](logicFAQ) / [直観論理](logicI) / [ラッセルの逆理](paradoxR) 
   - 思想: / [断片](snote1) / [論考](LW1) / [分析哲学](asoph) / [意味・規則](meaning)
 - 学習ノート:
-  - 論理学: / [命題論理](logicPR) / [1階述語論理](logicEL) / 
+  - 論理学: / [命題論理](logicPR) / [1階言語](LanguageEL) / [1階述語論理](logicEL) / 
 - PC:
   - 環境設定: / [機械学習](setupML) / 
