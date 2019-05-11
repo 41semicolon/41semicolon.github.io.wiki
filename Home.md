@@ -8,6 +8,8 @@
   - 数学: / [素数](integer) / [群環体](grf) / [情報理論](infoTech) / [ルベーグ積分](integralL)
   - 論理: / [略歴](logicHistory) / [FAQ](logicFAQ) / [直観論理](logicI) / [ラッセルの逆理](paradoxR) 
   - 思想: / [断片](snote1) / [論考](LW1) / [分析哲学](asoph) / [意味・規則](meaning)
+- プログラミング:
+  - JS: [rollup](rollup)
 - 学習ノート:
   - 論理学: / [命題論理](logicPR) / [1階言語](LanguageEL) / [1階述語論理](logicEL) / [自然演繹](ndeduction) / [各種証明](prof)
 - PC:
