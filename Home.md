@@ -13,4 +13,6 @@
 - 学習ノート:
   - 論理学: / [命題論理](logicPR) / [1階言語](LanguageEL) / [1階述語論理](logicEL) / [自然演繹](ndeduction) / [各種証明](prof)
 - PC:
-  - 環境設定: / [機械学習](setupML) / 
+  - 環境設定: / [機械学習](setupML) /
+
+[sandbox](sandbox)
