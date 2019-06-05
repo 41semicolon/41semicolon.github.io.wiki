@@ -7,7 +7,7 @@
 - 教養: / [行動経済](decision) / [メタ倫理](metaeth) / [名言？](meigen)
   - 数学: / [素数](integer) / [群環体](grf) / [情報理論](infoTech) / [ルベーグ積分](integralL) / [ビット演算](bit)
   - 論理: / [略歴](logicHistory) / [FAQ](logicFAQ) / [直観論理](logicI) / [ラッセルの逆理](paradoxR) 
-  - 思想: / [断片](snote1) / [論考](LW1) / [分析哲学](asoph) / [意味・規則](meaning)
+  - 思想: / [断片](snote1) / [論考](LW1) / [分析哲学](asoph) / [意味・規則](meaning) / [言語哲学大全](slogicae)
 - プログラミング:
   - JS: [rollup](rollup)
 - 社会: / [社会的な数字](social) / 
