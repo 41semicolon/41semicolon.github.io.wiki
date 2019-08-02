@@ -12,7 +12,7 @@
   - JS: [rollup](rollup)
 - 社会: / [社会的な数字](social) / 
 - 学習ノート:
-  - 論理学: / [命題論理](logicPR) / [1階言語](logicEL) / [1階言語misc](LanguageEL) / [自然演繹](ndeduction) / [各種証明](prof)
+  - 論理学: / [命題論理](logicPR) / [1階言語](logicEL) / [算術化](logicArth) /[1階言語misc](LanguageEL) / [自然演繹](ndeduction) / [各種証明](prof)
 - PC:
   - 環境設定: / [機械学習](setupML) /
 
