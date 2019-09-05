@@ -28,20 +28,21 @@ client.get('users/show', { screen_name: '41semicolon' }).then(r => console.log(r
 
 色々出てくるが `id_str` フィールドの数字が私のIDのようだ（注: `id` フィールドではない）。つまり `978090946972692480` が私のIDということになる。
 
-**DMを送る**: 特に特筆するべきはないが、渡すパラメータは [DM送信のAPIドキュメント](https://developer.twitter.com/en/docs/direct-messages/sending-and-receiving/api-reference/new-event) を参考にした
+**DMを送る**: 渡すパラメータは [DM送信のAPIドキュメント](https://developer.twitter.com/en/docs/direct-messages/sending-and-receiving/api-reference/new-event) を参考にした
 
 ```js
 const Twit = require('twit');
 const cred = require('./twitterSecret.json');
 const client = new Twit(cred);
-const me = '978090946972692480'; // ID for @41semicolon
 
-function sendDM (uid, msg) {
+async function sendDM (name, msg) {
+  const r = await client.get('users/show', { screen_name: name.replace('@', '') });
+  // console.log(r.data.id_str);
   return client.post(
     'direct_messages/events/new',
-    { event: { type: 'message_create', message_create: { target: { recipient_id: uid }, message_data: { text: msg } } } },
+    { event: { type: 'message_create', message_create: { target: { recipient_id: r.data.id_str }, message_data: { text: msg } } } },
   );
 }
 
-sendDM(me, 'hello, world3').then(() => console.log('ok'));
+sendDM('@41semicolon', 'xxxxy').then(() => console.log('ok'));
 ```
