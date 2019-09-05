@@ -26,7 +26,7 @@ const client = new Twit(cred);
 client.get('users/show', { screen_name: '41semicolon' }).then(r => console.log(r.data))
 ```
 
-色々出てくるが `id_str` フィールドの数字が私のIDのようだ（注: `id` フィールドではない）。つまり `1169248329374433280` が私のIDということになる。
+色々出てくるが `id_str` フィールドの数字が私のIDのようだ（注: `id` フィールドではない）。つまり `978090946972692480` が私のIDということになる。
 
 **DMを送る**: 特に特筆するべきはないが、渡すパラメータは [DM送信のAPIドキュメント](https://developer.twitter.com/en/docs/direct-messages/sending-and-receiving/api-reference/new-event) を参考にした
 
