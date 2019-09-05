@@ -9,7 +9,7 @@
   - 論理: / [略歴](logicHistory) / [FAQ](logicFAQ) / [直観論理](logicI) / [ラッセルの逆理](paradoxR) 
   - 思想: / [断片](snote1) / [『論考』](LW1) / [分析哲学](asoph) / [意味・規則](meaning) / [『大全』](slogicae)
 - プログラミング:
-  - [Twitter](twitter) / [rollup](rollup)
+  - [Twitter](twitter) / [RPA](rpa) / [rollup](rollup)
 - 社会: / [社会的な数字](social) / 
 - 学習ノート:
   - 論理学: / [命題論理](logicPR) / [1階言語](logicEL) / [算術化](logicArth) /[1階言語misc](LanguageEL) / [自然演繹](ndeduction) / [各種証明](prof)
