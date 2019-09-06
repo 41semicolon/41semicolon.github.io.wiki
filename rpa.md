@@ -16,7 +16,8 @@
 
 - マウスの移動: `pgui.moveTo(30, 40, duration=1)` で座標(30,40)に1秒かけてマウスを移動
     - `pgui.moveRel(30, 40, duration=1)` は相対的な移動（現在位置からの移動）
-- マウスのクリック: `pgui.click()` 左クリック。右クリックは `pgui.rightClick()`
+- マウスのクリック: `pgui.click()` 左クリック。
+    - 右クリックは `pgui.rightClick()`, ダブルクリックは `pgui.doubleClick()`
 - マウスのD&D: `pgui.mouseDown()` でマウス押下、その状態で`moveTo`して、`pgui.mouseUp()`でマウス押下の解除
 - マウスの現在位置の取得: `pgui.position()`
 
