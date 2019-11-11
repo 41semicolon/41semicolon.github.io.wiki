@@ -2,7 +2,7 @@
 
 - 健康: / [体重管理](health) / [歩行技術](walk) / 
 - 観光: / [諏訪](suwa) / [シンガポール](singapore) / [三浦半島](miura)
-- お金: / [投資判断](invest) / [税](tax) / [お得情報](freeLunch)
+- お金: / [底辺生活](lowLife) / [投資判断](invest) / [税](tax) / /[お得情報](freeLunch)
 - 趣味: / [ロープ](rope) / [ポーカ](holdem) / [Nox](nox) / [動画関連](av) / [iOSゲーム](iosgame) 
 - 教養: / [行動経済](decision) / [メタ倫理](metaeth) / [名言？](meigen)
   - 数学: / [素数](integer) / [群環体](grf) / [情報理論](infoTech) / [『ガール』](mgirl) / [ビット演算](bit)
