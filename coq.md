@@ -7,6 +7,7 @@
     - [Coqレポジトリのtheories](https://github.com/coq/coq/tree/master/theories): 証明のお手本として
 - articles
     - [Christine Paulin-Mohring『Introduction to the Calculus of Inductive Constructions』](https://hal.inria.fr/hal-01094195/document)
+    - [Pierre Castéran, Matthieu Sozeau 『A Gentle Introduction to Type Classes and Relations in Coq』](https://www.labri.fr/perso/casteran/CoqArt/TypeClassesTut/typeclassestut.pdf)
     - [髙橋真『Coqによる定理証明入門』](http://herb.h.kobe-u.ac.jp/coq/coq.pdf)
     - [Yves Bertot『Coq in a Hurry』](https://cel.archives-ouvertes.fr/file/index/docid/459139/filename/coq-hurry.pdf)
 
