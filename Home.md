@@ -3,7 +3,7 @@
 - お金: / [税](tax) / [投資判断](invest) / [底辺生活](lowLife) / [お得情報](freeLunch)
 - 健康: / [体重管理](health) / [歩行技術](walk) / 
 - 観光: / [諏訪](suwa) / [シンガポール](singapore) / [三浦半島](miura)
-- 趣味: / [ロープ](rope) / [ポーカ](holdem) / [Nox](nox) / [動画関連](av) / [iOSゲーム](iosgame) 
+- 趣味: / [ロープ](rope) / [将棋](shogi) /[ポーカ](holdem) / [Nox](nox) / [動画関連](av) / [iOSゲーム](iosgame) 
 - 教養: / [行動経済](decision) / [メタ倫理](metaeth) / [名言？](meigen)
   - 数学: / [素数](integer) / [群環体](grf) / [情報理論](infoTech) / [『ガール』](mgirl) / [ビット演算](bit)
   - 論理: / [略歴](logicHistory) / [FAQ](logicFAQ) / [直観論理](logicI) / [ラッセルの逆理](paradoxR) 
