@@ -4,7 +4,7 @@
 - 健康: / [体重管理](health) / [歩行技術](walk) / 
 - 観光: / [諏訪](suwa) / [シンガポール](singapore) / [三浦半島](miura)
 - 趣味: / [ロープ](rope) / [将棋](shogi) /[ポーカ](holdem) / [Nox](nox) / [動画関連](av) / [iOSゲーム](iosgame) 
-- 教養: / [行動経済](decision) / [メタ倫理](metaeth) / [名言？](meigen) / [寓話](guwa) / [小説技術](fart)
+- 教養: / [行動経済](decision) / [メタ倫理](metaeth) / [名言？](meigen) / [寓話](guwa) / [小説技術](fart) / [人生哲学](lifep)
   - 数学: / [素数](integer) / [群環体](grf) / [情報理論](infoTech) / [『ガール』](mgirl) / [ビット演算](bit)
   - 論理: / [略歴](logicHistory) / [FAQ](logicFAQ) / [直観論理](logicI) / [ラッセルの逆理](paradoxR) 
   - 思想: / [断片](snote1) / [『論考』](LW1) / [分析哲学](asoph) / [『意味・規則』](paradox_wit) /  [意味・規則](meaning) / [『大全』](slogicae) / [『知識』](epiBook) ([回答](epiBookSol))
