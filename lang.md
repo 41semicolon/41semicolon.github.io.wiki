@@ -20,7 +20,8 @@ Section 03　意味
 Section 04　変化
   Chapter 07 歴史言語学
   Chapter 08 比較言語学
-  Chapter 09 言語地理学                                                                                                                                      Section 05　変異
+  Chapter 09 言語地理学   
+Section 05　変異
   Chapter 10 社会言語学
 Section 06　記録
   Chapter 11 文字論
