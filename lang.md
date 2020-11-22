@@ -14,11 +14,14 @@ Section 02　構造（文法）
   Chapter 02 形態論
   Chapter 03 統語論
   Chapter 04 文章・談話
-Section 03　意味                                                                                                                                               Chapter 05 意味論
+Section 03　意味
+  Chapter 05 意味論
   Chapter 06 語用論
 Section 04　変化
   Chapter 07 歴史言語学
   Chapter 08 比較言語学
-  Chapter 09 言語地理学                                                                                                                                      Section 05　変異                                                                                                                                               Chapter 10 社会言語学
-Section 06　記録                                                                                                                                               Chapter 11 文字論
+  Chapter 09 言語地理学                                                                                                                                      Section 05　変異
+  Chapter 10 社会言語学
+Section 06　記録
+  Chapter 11 文字論
 ```
